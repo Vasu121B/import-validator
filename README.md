@@ -5,9 +5,7 @@ Personal project using sample records.
 I am practising checking records before they are loaded. If a row is
 bad, I want it saved with the reason, not just dropped.
 
-## What it does
-
-`generate_data.py` makes 500 sample transaction rows (CSV, plus JSON and XML samples) with 6 planted errors.
+`generate_data.py` makes 500 sample transaction rows (CSV, plus JSON and XML samples) with 6 errors in there to catch.
 
 `validate.py` checks each row for:
 - missing required fields
@@ -18,7 +16,7 @@ bad, I want it saved with the reason, not just dropped.
 
 Clean rows go to `output/clean.csv`. Bad rows go to `output/rejected.csv` with a `reject_reason`.
 
-Result on my test file: 500 rows, 494 clean, 6 rejected.
+On that file, 494 rows passed and 6 were rejected.
 
 ## Run it
 
