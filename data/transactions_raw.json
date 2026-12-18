@@ -1,0 +1,452 @@
+[
+  {
+    "transaction_id": "T0001",
+    "customer_id": "C015",
+    "transaction_date": "2026-11-01",
+    "amount": 668.69,
+    "currency": "CAD",
+    "channel": "online",
+    "status_code": "OK"
+  },
+  {
+    "transaction_id": "T0002",
+    "customer_id": "C018",
+    "transaction_date": "2026-11-24",
+    "amount": 96.73,
+    "currency": "CAD",
+    "channel": "mobile",
+    "status_code": "OK"
+  },
+  {
+    "transaction_id": "T0003",
+    "customer_id": "C076",
+    "transaction_date": "2026-11-14",
+    "amount": 33.45,
+    "currency": "CAD",
+    "channel": "online",
+    "status_code": "OK"
+  },
+  {
+    "transaction_id": "T0004",
+    "customer_id": "C030",
+    "transaction_date": "2026-11-17",
+    "amount": 543.81,
+    "currency": "CAD",
+    "channel": "mobile",
+    "status_code": "OK"
+  },
+  {
+    "transaction_id": "T0005",
+    "customer_id": "C070",
+    "transaction_date": "2026-11-14",
+    "amount": 202.29,
+    "currency": "CAD",
+    "channel": "mobile",
+    "status_code": "OK"
+  },
+  {
+    "transaction_id": "T0006",
+    "customer_id": "C001",
+    "transaction_date": "2026-11-25",
+    "amount": 726.21,
+    "currency": "CAD",
+    "channel": "mobile",
+    "status_code": "PENDING"
+  },
+  {
+    "transaction_id": "T0007",
+    "customer_id": "C044",
+    "transaction_date": "2026-11-09",
+    "amount": 144.15,
+    "currency": "CAD",
+    "channel": "branch",
+    "status_code": "OK"
+  },
+  {
+    "transaction_id": "T0008",
+    "customer_id": "C012",
+    "transaction_date": "2026-11-13",
+    "amount": 91.56,
+    "currency": "CAD",
+    "channel": "branch",
+    "status_code": "OK"
+  },
+  {
+    "transaction_id": "T0009",
+    "customer_id": "C006",
+    "transaction_date": "2026-11-24",
+    "amount": 416.19,
+    "currency": "CAD",
+    "channel": "online",
+    "status_code": "PENDING"
+  },
+  {
+    "transaction_id": "T0010",
+    "customer_id": "C011",
+    "transaction_date": "2026-11-18",
+    "amount": 267.39,
+    "currency": "CAD",
+    "channel": "mobile",
+    "status_code": "OK"
+  },
+  {
+    "transaction_id": "T0011",
+    "customer_id": "",
+    "transaction_date": "2026-11-07",
+    "amount": 635.59,
+    "currency": "CAD",
+    "channel": "online",
+    "status_code": "OK"
+  },
+  {
+    "transaction_id": "T0012",
+    "customer_id": "C038",
+    "transaction_date": "2026-11-03",
+    "amount": 770.51,
+    "currency": "CAD",
+    "channel": "online",
+    "status_code": "PENDING"
+  },
+  {
+    "transaction_id": "T0013",
+    "customer_id": "C036",
+    "transaction_date": "2026-11-15",
+    "amount": 573.94,
+    "currency": "CAD",
+    "channel": "branch",
+    "status_code": "OK"
+  },
+  {
+    "transaction_id": "T0014",
+    "customer_id": "C048",
+    "transaction_date": "2026-11-12",
+    "amount": 192.51,
+    "currency": "CAD",
+    "channel": "branch",
+    "status_code": "OK"
+  },
+  {
+    "transaction_id": "T0015",
+    "customer_id": "C078",
+    "transaction_date": "2026-11-21",
+    "amount": 158.17,
+    "currency": "CAD",
+    "channel": "mobile",
+    "status_code": "OK"
+  },
+  {
+    "transaction_id": "T0016",
+    "customer_id": "C021",
+    "transaction_date": "2026-11-15",
+    "amount": 344.61,
+    "currency": "CAD",
+    "channel": "mobile",
+    "status_code": "OK"
+  },
+  {
+    "transaction_id": "T0017",
+    "customer_id": "C042",
+    "transaction_date": "2026-11-27",
+    "amount": 692.64,
+    "currency": "CAD",
+    "channel": "online",
+    "status_code": "OK"
+  },
+  {
+    "transaction_id": "T0018",
+    "customer_id": "C005",
+    "transaction_date": "2026-11-26",
+    "amount": 287.33,
+    "currency": "CAD",
+    "channel": "branch",
+    "status_code": "OK"
+  },
+  {
+    "transaction_id": "T0019",
+    "customer_id": "C028",
+    "transaction_date": "2026-11-19",
+    "amount": 789.35,
+    "currency": "CAD",
+    "channel": "branch",
+    "status_code": "OK"
+  },
+  {
+    "transaction_id": "T0020",
+    "customer_id": "C064",
+    "transaction_date": "2026-11-13",
+    "amount": 796.79,
+    "currency": "CAD",
+    "channel": "mobile",
+    "status_code": "PENDING"
+  },
+  {
+    "transaction_id": "T0021",
+    "customer_id": "C019",
+    "transaction_date": "2026-11-09",
+    "amount": -50,
+    "currency": "CAD",
+    "channel": "mobile",
+    "status_code": "OK"
+  },
+  {
+    "transaction_id": "T0022",
+    "customer_id": "C075",
+    "transaction_date": "2026-11-14",
+    "amount": 808.55,
+    "currency": "CAD",
+    "channel": "branch",
+    "status_code": "OK"
+  },
+  {
+    "transaction_id": "T0023",
+    "customer_id": "C029",
+    "transaction_date": "2026-11-05",
+    "amount": 461.03,
+    "currency": "CAD",
+    "channel": "online",
+    "status_code": "OK"
+  },
+  {
+    "transaction_id": "T0024",
+    "customer_id": "C015",
+    "transaction_date": "2026-11-05",
+    "amount": 566.56,
+    "currency": "CAD",
+    "channel": "mobile",
+    "status_code": "PENDING"
+  },
+  {
+    "transaction_id": "T0025",
+    "customer_id": "C077",
+    "transaction_date": "2026-11-03",
+    "amount": 349.37,
+    "currency": "CAD",
+    "channel": "mobile",
+    "status_code": "PENDING"
+  },
+  {
+    "transaction_id": "T0026",
+    "customer_id": "C068",
+    "transaction_date": "2026-11-09",
+    "amount": 874.12,
+    "currency": "CAD",
+    "channel": "online",
+    "status_code": "OK"
+  },
+  {
+    "transaction_id": "T0027",
+    "customer_id": "C069",
+    "transaction_date": "2026-11-25",
+    "amount": 243.81,
+    "currency": "CAD",
+    "channel": "mobile",
+    "status_code": "OK"
+  },
+  {
+    "transaction_id": "T0028",
+    "customer_id": "C015",
+    "transaction_date": "2026-11-10",
+    "amount": 394.11,
+    "currency": "CAD",
+    "channel": "branch",
+    "status_code": "OK"
+  },
+  {
+    "transaction_id": "T0029",
+    "customer_id": "C034",
+    "transaction_date": "2026-11-17",
+    "amount": 686.96,
+    "currency": "CAD",
+    "channel": "mobile",
+    "status_code": "OK"
+  },
+  {
+    "transaction_id": "T0030",
+    "customer_id": "C039",
+    "transaction_date": "2026-11-27",
+    "amount": 576.86,
+    "currency": "CAD",
+    "channel": "mobile",
+    "status_code": "OK"
+  },
+  {
+    "transaction_id": "T0031",
+    "customer_id": "C020",
+    "transaction_date": "2026-13-40",
+    "amount": 687.45,
+    "currency": "CAD",
+    "channel": "mobile",
+    "status_code": "OK"
+  },
+  {
+    "transaction_id": "T0032",
+    "customer_id": "C077",
+    "transaction_date": "2026-11-11",
+    "amount": 442.3,
+    "currency": "CAD",
+    "channel": "online",
+    "status_code": "OK"
+  },
+  {
+    "transaction_id": "T0033",
+    "customer_id": "C040",
+    "transaction_date": "2026-11-08",
+    "amount": 56.84,
+    "currency": "CAD",
+    "channel": "mobile",
+    "status_code": "OK"
+  },
+  {
+    "transaction_id": "T0034",
+    "customer_id": "C011",
+    "transaction_date": "2026-11-24",
+    "amount": 439.96,
+    "currency": "CAD",
+    "channel": "online",
+    "status_code": "OK"
+  },
+  {
+    "transaction_id": "T0035",
+    "customer_id": "C017",
+    "transaction_date": "2026-11-22",
+    "amount": 430.38,
+    "currency": "CAD",
+    "channel": "mobile",
+    "status_code": "OK"
+  },
+  {
+    "transaction_id": "T0036",
+    "customer_id": "C034",
+    "transaction_date": "2026-11-17",
+    "amount": 785.83,
+    "currency": "CAD",
+    "channel": "branch",
+    "status_code": "OK"
+  },
+  {
+    "transaction_id": "T0037",
+    "customer_id": "C070",
+    "transaction_date": "2026-11-25",
+    "amount": 658.29,
+    "currency": "CAD",
+    "channel": "online",
+    "status_code": "OK"
+  },
+  {
+    "transaction_id": "T0038",
+    "customer_id": "C052",
+    "transaction_date": "2026-11-22",
+    "amount": 586.64,
+    "currency": "CAD",
+    "channel": "branch",
+    "status_code": "PENDING"
+  },
+  {
+    "transaction_id": "T0039",
+    "customer_id": "C016",
+    "transaction_date": "2026-11-08",
+    "amount": 206.1,
+    "currency": "CAD",
+    "channel": "branch",
+    "status_code": "OK"
+  },
+  {
+    "transaction_id": "T0040",
+    "customer_id": "C076",
+    "transaction_date": "2026-11-18",
+    "amount": 210.95,
+    "currency": "CAD",
+    "channel": "online",
+    "status_code": "OK"
+  },
+  {
+    "transaction_id": "T0041",
+    "customer_id": "C010",
+    "transaction_date": "2026-11-23",
+    "amount": 569.84,
+    "currency": "CAD",
+    "channel": "online",
+    "status_code": "XYZ"
+  },
+  {
+    "transaction_id": "T0042",
+    "customer_id": "C005",
+    "transaction_date": "2026-11-28",
+    "amount": 300.73,
+    "currency": "CAD",
+    "channel": "mobile",
+    "status_code": "OK"
+  },
+  {
+    "transaction_id": "T0043",
+    "customer_id": "C036",
+    "transaction_date": "2026-11-22",
+    "amount": 439.45,
+    "currency": "CAD",
+    "channel": "mobile",
+    "status_code": "OK"
+  },
+  {
+    "transaction_id": "T0044",
+    "customer_id": "C074",
+    "transaction_date": "2026-11-19",
+    "amount": 428.04,
+    "currency": "CAD",
+    "channel": "branch",
+    "status_code": "PENDING"
+  },
+  {
+    "transaction_id": "T0045",
+    "customer_id": "C025",
+    "transaction_date": "2026-11-04",
+    "amount": 91.75,
+    "currency": "CAD",
+    "channel": "branch",
+    "status_code": "OK"
+  },
+  {
+    "transaction_id": "T0046",
+    "customer_id": "C055",
+    "transaction_date": "2026-11-14",
+    "amount": 422.99,
+    "currency": "CAD",
+    "channel": "mobile",
+    "status_code": "OK"
+  },
+  {
+    "transaction_id": "T0047",
+    "customer_id": "C013",
+    "transaction_date": "2026-11-02",
+    "amount": 365.35,
+    "currency": "CAD",
+    "channel": "branch",
+    "status_code": "OK"
+  },
+  {
+    "transaction_id": "T0048",
+    "customer_id": "C032",
+    "transaction_date": "2026-11-07",
+    "amount": 175.24,
+    "currency": "CAD",
+    "channel": "branch",
+    "status_code": "OK"
+  },
+  {
+    "transaction_id": "T0049",
+    "customer_id": "C055",
+    "transaction_date": "2026-11-06",
+    "amount": 254.3,
+    "currency": "CAD",
+    "channel": "online",
+    "status_code": "OK"
+  },
+  {
+    "transaction_id": "T0050",
+    "customer_id": "C057",
+    "transaction_date": "2026-11-26",
+    "amount": 775.91,
+    "currency": "CAD",
+    "channel": "mobile",
+    "status_code": "OK"
+  }
+]
