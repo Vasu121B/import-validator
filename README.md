@@ -1,34 +1,23 @@
 # Import validator
 
-Personal project using sample records.
+Personal project using sample transaction records.
 
-I am practising checking records before they are loaded. If a row is
-bad, I want it saved with the reason, not just dropped.
+Checks each record before it is loaded: missing required fields,
+duplicate transaction IDs, bad dates, amounts that are not positive
+numbers, and unknown status codes. Rows that pass go to
+`output/clean.csv`. Rows that fail go to `output/rejected.csv` with a
+`reject_reason`, so each problem can be followed up instead of the row
+quietly disappearing.
 
-`generate_data.py` makes 500 sample transaction rows (CSV, plus JSON and XML samples) with 6 errors in there to catch.
+`generate_data.py` writes the sample file as CSV, with JSON and XML
+copies of the same records. `validate.py` runs the checks on the CSV.
 
-`validate.py` checks each row for:
-- missing required fields
-- duplicate transaction_id
-- bad dates
-- amounts that are not positive numbers
-- unknown status codes
-
-Clean rows go to `output/clean.csv`. Bad rows go to `output/rejected.csv` with a `reject_reason`.
-
-On that file, 494 rows passed and 6 were rejected.
-
-## Run it
+Run it:
 
 ```
 python3 generate_data.py
 python3 validate.py
+python3 -m pytest tests/
 ```
 
-Tests in `tests/test_validate.py` cover a good row, a negative amount, and a duplicate id.
-
-Still to do: load the clean rows into SQLite, then SQL checks for large
-amounts and repeat transactions. Excel summary after that.
-
-The rules are simple and the records are sample data. It checks records, it
-does not detect fraud.
+The tests cover a clean row, a negative amount, and a duplicate ID.
