@@ -1,8 +1,9 @@
 # Import validator
 
-Personal project, synthetic data only. No real customer data.
+Personal project, made-up data only.
 
-I made this to practise the back-office check that happens before records load into a system: bad rows should not go in silently, and every rejected row needs a reason.
+I am practising checking records before they are loaded. If a row is
+bad, I want it saved with the reason, not just dropped.
 
 ## What it does
 
@@ -17,7 +18,7 @@ I made this to practise the back-office check that happens before records load i
 
 Clean rows go to `output/clean.csv`. Bad rows go to `output/rejected.csv` with a `reject_reason`.
 
-Result: raw 500, clean 494, rejected 6. The counts have to add up: raw = clean + rejected. The script asserts that.
+Result on my test file: 500 rows, 494 clean, 6 rejected.
 
 ## Run it
 
@@ -28,12 +29,8 @@ python3 validate.py
 
 Tests in `tests/test_validate.py` cover a good row, a negative amount, and a duplicate id.
 
-## Next
+Still to do: load the clean rows into SQLite, then SQL checks for large
+amounts and repeat transactions. Excel summary after that.
 
-- Load clean rows into SQLite and reconcile the counts in SQL
-- Alert rules in SQL (large amount, rapid repeat) with a review queue
-- Excel summary by reject reason
-
-## Limits
-
-Synthetic data, simple rules. This is record checking, not fraud detection.
+The rules are simple and the data is made up. It checks records, it
+does not detect fraud.
