@@ -1,13 +1,13 @@
 # Import validator
 
-Personal project, made-up data only.
+Personal project using sample records.
 
 I am practising checking records before they are loaded. If a row is
 bad, I want it saved with the reason, not just dropped.
 
 ## What it does
 
-`generate_data.py` makes 500 fake transaction rows (CSV, plus JSON and XML samples) with 6 planted errors.
+`generate_data.py` makes 500 sample transaction rows (CSV, plus JSON and XML samples) with 6 planted errors.
 
 `validate.py` checks each row for:
 - missing required fields
@@ -32,5 +32,5 @@ Tests in `tests/test_validate.py` cover a good row, a negative amount, and a dup
 Still to do: load the clean rows into SQLite, then SQL checks for large
 amounts and repeat transactions. Excel summary after that.
 
-The rules are simple and the data is made up. It checks records, it
+The rules are simple and the records are sample data. It checks records, it
 does not detect fraud.
