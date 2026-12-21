@@ -10,11 +10,13 @@ import json
 import sqlite3
 import xml.etree.ElementTree as ET
 from collections import Counter
+from math import isfinite
 from datetime import date, datetime, timezone
 from pathlib import Path
 
 base = Path(__file__).parent
 KNOWN_STATUS = {"OK", "PENDING"}
+KNOWN_CHANNEL = {"online", "branch", "mobile"}
 FIELDS = ["transaction_id", "customer_id", "transaction_date",
           "amount", "currency", "channel", "status_code"]
 
@@ -50,12 +52,21 @@ def check(row, seen_ids):
     except (ValueError, TypeError):
         return "bad date"
     try:
-        if float(row["amount"]) <= 0:
+        amount = float(row["amount"])
+        if not isfinite(amount):
+            return "amount not a number"
+        if amount <= 0:
             return "amount not positive"
     except (ValueError, TypeError):
         return "amount not a number"
+    if len(row["currency"]) != 3 or not row["currency"].isalpha():
+        return "bad currency"
+    if round(amount, 2) != amount:
+        return "amount has more than 2 decimal places"
     if row.get("status_code") not in KNOWN_STATUS:
         return "unknown status_code"
+    if row.get("channel") not in KNOWN_CHANNEL:
+        return "unknown channel"
     return ""
 
 
@@ -124,6 +135,7 @@ def run(input_path, input_format, out_dir):
         "clean": len(clean),
         "rejected": len(rejected),
         "reject_reasons": dict(Counter(r["reject_reason"] for r in rejected)),
+        "reject_rate_percent": round(len(rejected) / len(rows) * 100, 1) if rows else 0,
     }
     with open(out_dir / "summary.json", "w") as f:
         json.dump(summary, f, indent=2)
