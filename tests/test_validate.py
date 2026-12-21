@@ -109,3 +109,12 @@ def test_infinity_amount_and_bad_currency_rejected():
 def test_unknown_channel_and_cents_rejected():
     assert check({**good, "channel": "fax"}, set()) == "unknown channel"
     assert check({**good, "amount": "10.999"}, set()) == "amount has more than 2 decimal places"
+
+
+def test_channel_case_and_spaces_pass():
+    rows = [{"transaction_id": "T1", "customer_id": "C1",
+             "transaction_date": "2026-01-01", "amount": "10.00",
+             "currency": " cad ", "channel": " Online ",
+             "status_code": " ok "}]
+    clean, rejected = split_rows(rows)
+    assert len(clean) == 1 and not rejected
