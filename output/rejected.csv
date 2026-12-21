@@ -1,0 +1,7 @@
+transaction_id,customer_id,transaction_date,amount,currency,channel,status_code,reject_reason
+T0011,,2026-11-07,635.59,CAD,online,OK,missing required field
+T0021,C019,2026-11-09,-50,CAD,mobile,OK,amount not positive
+T0031,C020,2026-13-40,687.45,CAD,mobile,OK,bad date
+T0041,C010,2026-11-23,569.84,CAD,online,XYZ,unknown status_code
+T0050,C007,2026-11-21,899.36,CAD,online,OK,duplicate transaction_id
+T0061,C080,2026-11-03,380.21,,mobile,OK,missing required field
