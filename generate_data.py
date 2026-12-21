@@ -1,4 +1,4 @@
-"""Make messy synthetic transaction data. No real customer data."""
+"""Make sample transaction records with a few planted errors."""
 import csv, json, random
 from pathlib import Path
 random.seed(42)
@@ -27,10 +27,10 @@ fields = list(rows[0].keys())
 with open(base / "transactions_raw.csv", "w", newline="") as f:
     w = csv.DictWriter(f, fieldnames=fields); w.writeheader(); w.writerows(rows)
 with open(base / "transactions_raw.json", "w") as f:
-    json.dump(rows[:50], f, indent=2)
+    json.dump(rows, f, indent=2)
 with open(base / "transactions_raw.xml", "w") as f:
     f.write("<transactions>\n")
-    for r in rows[:20]:
+    for r in rows:
         f.write("  <transaction>" + "".join(f"<{k}>{v}</{k}>" for k, v in r.items()) + "</transaction>\n")
     f.write("</transactions>\n")
-print(f"Wrote {len(rows)} synthetic rows (6 planted errors)")
+print(f"Wrote {len(rows)} sample rows (6 planted errors)")
