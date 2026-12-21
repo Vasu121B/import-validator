@@ -1,0 +1,14 @@
+{
+  "run_at": "2026-12-21T01:51:27+00:00",
+  "input_format": "xml",
+  "raw": 500,
+  "clean": 494,
+  "rejected": 6,
+  "reject_reasons": {
+    "missing required field": 2,
+    "amount not positive": 1,
+    "bad date": 1,
+    "unknown status_code": 1,
+    "duplicate transaction_id": 1
+  }
+}
