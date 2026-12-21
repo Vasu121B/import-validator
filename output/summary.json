@@ -1,6 +1,6 @@
 {
-  "run_at": "2026-12-21T01:51:27+00:00",
-  "input_format": "xml",
+  "run_at": "2026-12-21T09:01:15+00:00",
+  "input_format": "csv",
   "raw": 500,
   "clean": 494,
   "rejected": 6,
@@ -10,5 +10,6 @@
     "bad date": 1,
     "unknown status_code": 1,
     "duplicate transaction_id": 1
-  }
+  },
+  "reject_rate_percent": 1.2
 }
