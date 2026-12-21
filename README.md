@@ -1,8 +1,8 @@
 # Import validator
 
-A small check that runs before transaction records load into a database, so bad rows get caught with a reason instead of slipping in quietly. It uses sample records I generated, in CSV, JSON, and XML, because real payment data is not mine to publish.
+A check that runs before transaction records load into a database, so bad rows get caught with a reason. Sample records I generated, in CSV, JSON, and XML. Real payment data is not mine to publish.
 
-On the sample set: 500 records in, 494 clean, 6 rejected. The six rejects each carry a reason the sender could act on:
+Sample set: 500 in, 494 clean, 6 rejected, each with a reason:
 
 | Reason | Count |
 |---|---|
@@ -14,11 +14,11 @@ On the sample set: 500 records in, 494 clean, 6 rejected. The six rejects each c
 
 ## How it works
 
-`validate.py` reads the same records from any of the three formats. One row is one transaction. It trims spaces and upper-cases currency and status codes first, so `" cad "` still passes, then checks for missing fields, duplicate IDs, bad dates, amounts that are not positive numbers (infinity fails, and so do amounts with more than two decimal places), currency codes that are not three letters, and unknown status codes or channels.
+`validate.py` reads any of the three formats, one row per transaction. It trims spaces and normalises case first, so `" cad "` and `" Online "` pass. Checks: missing fields, duplicate IDs, bad dates, non-positive amounts (infinity and over-two-decimal amounts fail), currency not three letters, unknown status or channel. Tests cover the extra checks; the six rejects above are planted in the sample.
 
-Clean rows go to `output/clean.csv` and into SQLite. Rejected rows go to `output/rejected.csv` with the reason, so nothing just disappears. Each run writes `output/summary.json` with the reject rate and adds a row to the SQLite `runs` table. If raw does not equal clean plus rejected, the run stops instead of reporting numbers I cannot trust.
+Clean rows go to `output/clean.csv` and SQLite, rejected to `output/rejected.csv` with the reason. Each run writes `summary.json` with the reject rate and a SQLite `runs` row. If raw ≠ clean + rejected, the run stops.
 
-Standard library only, no installs. One honest limit: this checks the shape of a record, not whether a payment itself is genuine.
+Standard library only. Limit: record shape only, not whether a payment is genuine.
 
 ```
 python3 generate_data.py
