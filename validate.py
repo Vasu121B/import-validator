@@ -76,6 +76,7 @@ def split_rows(rows):
         row = {field: str(row.get(field) or "").strip() for field in FIELDS}
         row["currency"] = row["currency"].upper()
         row["status_code"] = row["status_code"].upper()
+        row["channel"] = row["channel"].lower()
         reason = check(row, seen)
         if row["transaction_id"]:
             seen.add(row["transaction_id"])
@@ -123,7 +124,8 @@ def load_sqlite(db_path, clean, summary):
 def run(input_path, input_format, out_dir):
     rows = LOADERS[input_format](input_path)
     clean, rejected = split_rows(rows)
-    assert len(rows) == len(clean) + len(rejected), "counts do not reconcile"
+    if len(rows) != len(clean) + len(rejected):
+        raise ValueError("counts do not reconcile")
     out_dir = Path(out_dir)
     out_dir.mkdir(parents=True, exist_ok=True)
     write_csv(out_dir / "clean.csv", clean, FIELDS)
