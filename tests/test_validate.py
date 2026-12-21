@@ -100,3 +100,12 @@ def test_json_null_becomes_empty_not_the_word_none(tmp_path):
     rows = load_json(path)
     assert rows[0]["customer_id"] == ""
     assert split_rows(rows)[1][0]["reject_reason"] == "missing required field"
+
+
+def test_infinity_amount_and_bad_currency_rejected():
+    assert check({**good, "amount": "inf"}, set()) == "amount not a number"
+    assert check({**good, "currency": "CA"}, set()) == "bad currency"
+
+def test_unknown_channel_and_cents_rejected():
+    assert check({**good, "channel": "fax"}, set()) == "unknown channel"
+    assert check({**good, "amount": "10.999"}, set()) == "amount has more than 2 decimal places"
